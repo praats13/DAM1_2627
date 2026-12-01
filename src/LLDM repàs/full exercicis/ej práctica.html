@@ -38,12 +38,92 @@
             </section>
             <section>
                 <h2>Horarios</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Actividad</th>
+                            <th rowspan="2">Monitor</th>
+                            <th colspan="2">Horario</th>
+                        </tr>
+                        <tr>
+                            <th>Día</th>
+                            <th>Hora</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Baloncesto</td>
+                            <td rowspan="2">Kyrie Irving</td>
+                            <td>Martes</td>
+                            <td rowspan="2">16:00</td>
+                        </tr>
+                        <tr>
+                            <td>Miércoles</td>
+                        </tr>
+                        <tr>
+                            <td>Fútbol</td>
+                            <td>Lamine Yamal</td>
+                            <td>Lunes</td>
+                            <td>16:00</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Bádminton</td>
+                            <td rowspan="2">Carolina Marín</td>
+                            <td>Viernes</td>
+                            <td rowspan="2">16:00</td>
+                        </tr>
+                        <tr>
+                            <td>Jueves</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Plazas disponibles</td>
+                            <td>13</td>
+                        </tr>
+                    </tfoot>
+                </table>
             </section>
             <section>
                 <h2>Inscripción</h2>
+                <form method="post" action="#">
+                    <fieldset>
+                        <legend>DATOS PERSONALES</legend>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" name="nombre" id="nombre"> <br>
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" name="email" id="email"> <br>
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" name="telefono" id="telefono"> <br>
+                        <label for="edad">Edad:</label>
+                        <input type="number" name="edad" id="edad" min="0" max="100">
+                    </fieldset>
+                    <fieldset>
+                        <legend>DATOS DE L'ACTIVIDAD</legend>
+                        <label for="actividad">Actividad</label>
+                        <select name="actividad" id="actividad">
+                            <option value="" selected>Elige una actividad</option>
+                            <option value="baloncesto">Baloncesto</option>
+                            <option value="futbol">Fútbol</option>
+                            <option value="badminton">Bádminton</option>
+                        </select><br>
+                        <label for="coment">Comentarios:</label><br>
+                        <textarea name="coment" id="coment"></textarea><br>
+                        <label for="normas">Acepto las normas del club</label>
+                        <input type="checkbox" name="normas" id="normas" required><br><br>
+
+                        <button type="submit">Enviar</button>
+                        <input type="reset" value="Borrar">
+                    </fieldset>
+                </form>
             </section>
             <section>
                 <h2>Contacto</h2>
+                <video src="https://youtu.be/4Pc01w1n9Mg?list=PLSXiMEZEC5Pm_IpK1VxSCZi1h0XMF2HfG" controls width="400"
+                    height="225">NBA CLASSIC GAME - KYRIE IRVING 60PTS</video><br>
+                <iframe width="400" height="225"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50813.53385832391!2d-115.84520651470527!3d37.251364313016076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80b81baaba3e8c81%3A0x970427e38e6237ae!2s%C3%81rea%2051%2C%20Nevada%2C%20EE.%20UU.!5e0!3m2!1ses!2ses!4v1796147304893!5m2!1ses!2ses"
+                    frameborder="0"></iframe>
             </section>
         </main>
         <footer>
