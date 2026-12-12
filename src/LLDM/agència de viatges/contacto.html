@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Racó Salvatge Viatges - Contacte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Racó Salvatge Viatges</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inici</a>
+    <a href="destinos.html">Destins</a>
+    <a href="quienes-somos.html">Qui som</a>
+    <a href="contacto.html">Contacte</a>
+  </nav>
+
+  <main>
+    <h2>Contacta amb nosaltres</h2>
+    <p>Explica'ns on t'agradaria anar i et respondrem aviat.</p>
+
+    <form action="#" method="post">
+
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="correu">Correu electrònic</label>
+      <input type="email" id="correu" name="correu" required>
+
+      <label for="desti">Destí d'interès</label>
+      <select id="desti" name="desti">
+        <option value="vall-ecos">Vall dels Ecos</option>
+        <option value="illa-verda">Illa Verda</option>
+        <option value="selva-boira">Selva de la Boira</option>
+        <option value="desert-sal">Desert de Sal</option>
+      </select>
+
+      <label for="missatge">Missatge</label>
+      <textarea id="missatge" name="missatge" rows="5"></textarea>
+
+      <button type="submit">Envia el missatge</button>
+    </form>
+
+    <h2>On som</h2>
+    <iframe src="https://www.google.com/maps?q=Barcelona&amp;output=embed" title="Mapa amb la ubicació de l'agència"
+      loading="lazy">
+    </iframe>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Racó Salvatge Viatges · Projecte d'aula (agència inventada)</p>
+  </footer>
+
+</body>
+
+</html>
